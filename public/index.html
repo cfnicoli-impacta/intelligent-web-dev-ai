@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Pesquise e converse com a Intelli, sua assistente de IA.">
+    <title>Intelli Search</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/dompurify@3.2.4/dist/purify.min.js"></script>
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <div class="app" id="app">
+      <header class="search-header">
+        <a class="brand" href="/" aria-label="Intelli Search - início">
+          <span class="brand-blue">I</span><span class="brand-red">n</span><span class="brand-yellow">t</span><span class="brand-blue">e</span><span class="brand-green">l</span><span class="brand-red">l</span><span class="brand-blue">i</span>
+        </a>
+
+        <form class="search-form" id="search-form" role="search">
+          <label class="visually-hidden" for="search-input">Digite sua pergunta</label>
+          <input
+            id="search-input"
+            name="message"
+            type="search"
+            maxlength="500"
+            autocomplete="off"
+            placeholder="Pesquise ou pergunte qualquer coisa"
+            required
+          >
+          <button class="search-icon-button" type="submit" value="search" aria-label="Pesquisar">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10.8" cy="10.8" r="6.8"></circle>
+              <path d="m16 16 4.2 4.2"></path>
+            </svg>
+          </button>
+          <div class="search-actions">
+            <button class="action-button" type="submit" value="search">Pesquisar</button>
+            <button class="action-button" type="submit" value="lucky">Estou com sorte</button>
+          </div>
+        </form>
+
+        <button class="new-search-button" id="new-search" type="button">Nova pesquisa</button>
+      </header>
+
+      <main>
+        <section class="home-intro" id="home-intro" aria-label="Pesquisa Intelli">
+          <p>Encontre respostas com inteligência</p>
+        </section>
+        <section class="results" id="results" aria-live="polite" aria-label="Respostas da pesquisa"></section>
+      </main>
+
+      <footer class="footer">
+        <span>Intelli Search</span>
+        <span>Respostas geradas por inteligência artificial</span>
+      </footer>
+    </div>
+  </body>
+</html>
